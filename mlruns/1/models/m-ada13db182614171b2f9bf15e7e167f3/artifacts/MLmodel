@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/rkb91/Desktop/compressor-mlops/mlruns/1/models/m-ada13db182614171b2f9bf15e7e167f3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-ada13db182614171b2f9bf15e7e167f3
+model_size_bytes: 3164008
+model_uuid: m-ada13db182614171b2f9bf15e7e167f3
+prompts: null
+run_id: 3eb3b00485f84934a073ca27c8249879
+utc_time_created: '2026-12-06 18:25:52.651152'

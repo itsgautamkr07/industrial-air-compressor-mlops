@@ -1,0 +1,7 @@
+Model,Dataset,Macro_F1,Precision,Recall,Accuracy,Confusion_Matrix
+Baseline_LogisticRegression,V1_Locked_Test,0.7926,0.7917,0.7937,0.8063,"[[85, 16], [15, 44]]"
+Baseline_LogisticRegression,V2_Locked_Test,0.7867,0.7911,0.7834,0.8,"[[22, 9], [7, 42]]"
+Baseline_LogisticRegression,Pooled_Locked_Test,0.8027,0.8021,0.8035,0.8042,"[[107, 25], [22, 86]]"
+Selected_Best_Model,V1_Locked_Test,0.7926,0.7917,0.7937,0.8063,"[[85, 16], [15, 44]]"
+Selected_Best_Model,V2_Locked_Test,0.7748,0.7767,0.7732,0.7875,"[[22, 9], [8, 41]]"
+Selected_Best_Model,Pooled_Locked_Test,0.7983,0.7979,0.7988,0.8,"[[107, 25], [23, 85]]"
